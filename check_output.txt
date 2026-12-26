@@ -1,0 +1,6 @@
+single tail, remote cross, cross error, local error [8.65546233981438e-06, 1.8416362796680523e-05, 0.00135160951766635, 0.001804414276499525]
+majority error at n=33 0.0009509599956171567
+altered margin claims rejected 10
+72-digit direct kernel points 4120
+finite projection controls 4050
+33-cell error by convolution 35084231326971293/36893488147419103232
