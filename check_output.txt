@@ -1,3 +1,14 @@
+Revised model and rotated local control (revision.py, inversion.py)
+tail, axial remainder, transverse remainder, cross error, trace error [1.5387488604114454e-05, 0.001794019539928571, 1.6855967078189302e-05, 0.008592140200029756, 0.0018209572580040732]
+old rotated local control 1/60 0.000810263682515039 0.0007404584086285398
+old rotated local control 1/32 0.002830777585208723 0.0007409444033999978
+majority error 0.0009509599956171567
+rejected margin changes 10
+new direct dipole samples 2056
+former rotated samples 3700
+separate remote estimates 0.0014559500899510467 3.2379697464328397e-06
+
+Earlier checks (bounds.py, replay.py), retained for comparison
 single tail, remote cross, cross error, local error [8.65546233981438e-06, 1.8416362796680523e-05, 0.00135160951766635, 0.001804414276499525]
 majority error at n=33 0.0009509599956171567
 altered margin claims rejected 10
