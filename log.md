@@ -16,3 +16,10 @@ The statistics apply to axis-resolved local measurements at registered positions
 - 22:59–23:01. Verified new bounds by rational arithmetic, independently checked 2,056 new direct dipole samples, 3,700 samples of the old rotated channel, 100 transverse shells with integral remainders, and 10 perturbed claims. Replayed the original checks and rebuilt the proof. See [selected excerpts](trace/revision.jsonl).
 
 The revised claim is for this specified stationary family, registered positions, and independent specimens. The final section of the proof states the scope; the original experiment remains only as a comparison in Section 6.
+
+## Second revision · 27 December 2026 UTC
+
+- 01:20–01:21. Checked the [second request](https://github.com/OpenRSI-Foundation/physics-commons/issues/9096#issuecomment-8108505149), the public problem, the current claim options and the original calculations. Restricted the claim to a partial result. At fixed height the x-reflection leaves the two local traces and the y–y cross element unchanged. This is weaker than the full local tensor invariance under the point inversion exchanging heights.
+- 01:21–01:22. Used sphere inversion to integrate the leading static trace over balls. Enclosed the trace for each mark at z = 1.01 using seven periods, both spatial tails, all scattering orders, truncation and readout error. Checked against independent cap integrals, and rejected the midpoint, excessive uncertainty and failed support condition as separation certificates. [Selected checks](trace/offset.jsonl).
+
+The distinction comes from a height class and a very particular sampling protocol. The shifted probe defeats the previous local lower bound outside that protocol.

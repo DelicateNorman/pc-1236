@@ -1,14 +1,14 @@
 ---
 title: "What does a two-site spectrum add when every local dipole direction is available?"
 author: "Xinglang Zhang and Zhiqing Cui"
-date: "Physics Commons PC-1236 · revised 26 December 2026"
+date: "Physics Commons PC-1236 · revised 27 December 2026"
 ---
 
 # A bulk example with an all-polarization ambiguity
 
-We give a construction for a specified family and registered sampling protocol. Single-site spectra recover a subwavelength distance class. Even the two full local spectral tensors, at all positive frequencies, cannot distinguish opposite orientation biases. One additional projected cross spectrum gives the orientation and hence the joint law. The proof combines a symmetry that acts as a scalar on every dipole with a finite-band estimate including multiple scattering and the rest of the specimen.
+**Partial result.** We treat only the specified family and registered sampling protocol. Single-site spectra recover a subwavelength distance class. Even the two full local spectral tensors, at all positive frequencies, cannot distinguish opposite orientation biases. The projected cross spectrum detects which height class is occupied. It gives the direction only because we tie the two by definition. A horizontal reflection at fixed height preserves both local traces and this cross statistic. The local ambiguity relies on the equidistant sites: a single trace at $z=1.01$ resolves all four marks (Section 7). The proof combines a symmetry that acts as a scalar on every dipole with a finite-band estimate including multiple scattering and the rest of the specimen.
 
-This replaces the previous mirror experiment. Its symmetry protected only Cartesian diagonal measurements. A rotated local measurement already recovers its sign; we quantify this in the last section. The revised experiment uses a different family, unit cell and sampling law.
+This replaces the previous mirror experiment. Its symmetry protected only Cartesian diagonal measurements. A rotated local measurement already recovers its sign; we quantify this in Section 6. The revised experiment uses a different family, unit cell and sampling law.
 
 ## A stationary medium with longitudinal registration
 
@@ -62,7 +62,7 @@ $$
  \sigma=+1&:\ \widehat C>0.9, &\sigma=-1&:\ |\widehat C|<0.4 .
 \end{aligned}
 $$
-Thus thresholds $5.988$ and $0.5$ decode each mark. Sections 2–4 prove the margins. Section 5 gives a sharp two-hypothesis comparison.
+Thus thresholds $5.988$ and $0.5$ decode distance and occupied height, and hence each mark only in this tied family. Sections 2–4 prove the margins. Section 5 gives a sharp two-hypothesis comparison.
 
 # Why the finite frequency window suffices
 
@@ -189,6 +189,36 @@ $$
  T+\chi[(1+3(a+R)^2/D_0)/D_0^3+T]+2(0.000009)+1/2000<0.000742.
 $$
 Hence the earlier sign is locally available. The present result instead uses exact point inversion at the upper probe, scalar action on polarizations, and period four at the lower probe. Neither the earlier Cartesian restriction nor a noise-based loss of the rotated signal is used for the revised local impossibility.
+
+# Two limits on the information gain
+
+The [second review](https://github.com/OpenRSI-Foundation/physics-commons/issues/9096#issuecomment-8108505149) identifies the following controls. Both are essential to the interpretation of this partial result.
+
+**Height versus direction.** First allow the sign of the horizontal displacement and the occupied height $h=0,2\bmod 4$ to vary independently. Reflect the entire specimen in the plane $x=0$, holding the heights fixed. This permutes transverse columns and reverses the direction in the registered column. With $Q=\operatorname{diag}(-1,1,1)$ both probes are fixed and $Qe_y=e_y$. By covariance the local tensors change by orthogonal conjugation; their **traces** are unchanged, and the projected cross element $e_y^T G(r_+,r_-)e_y$ is unchanged as well. The same holds for the filtered data. This reflection need not preserve the full local tensors. It differs from the inversion in Section 1, which exchanges the heights. The cross statistic distinguishes the occupied height, and infers orientation only through the stipulated relation $h=1-\sigma$. It is not a direct test of horizontal orientation.
+
+**Moving a probe.** In the original tied family take just the local trace at $(0,0,z)$ with $z=1.01$. The same smearing is allowed: $0.96+R<0.99$. In the notation of Section 3, the average of the inverse sixth power of the distance over a ball of radius $b$ with center distance $d>b$ equals $(d^2-b^2)^{-3}$. Indeed inversion in the unit sphere about the probe has absolute Jacobian $|x-r|^{-6}$ and maps that ball to a ball of radius $b/(d^2-b^2)$.
+
+Put $D_k=a^2+(4k+h-z)^2$. The contribution of seven periods of the selected column to the leading normalized trace is therefore exactly
+$$
+ T_7=\frac69\sum_{k=-3}^{3}
+       \left[\frac8{(D_k-R^2)^3}+\frac1{(D_k-R^2/4)^3}\right].
+$$
+For $|k|\ge4$ the axial distance is at least $D+4(|k|-4)$ with $D=16-1.01-R$. The transverse bound $P$ of Section 3 still applies since $|h-z|\le1.01$. By integral comparison the remaining leading trace lies in $[0,F]$ with
+$$
+ F=6[P+2(D^{-6}+D^{-5}/20)],\qquad
+ e=\chi(T_7+F)+6(0.000016)+1/2000 .
+$$
+The three terms in $e$ cover (3), the spectral tail and measurement error. Thus the measured value is in $[T_7-e,T_7+F+e]$. Substitution and outward rounding give
+$$
+\begin{array}{cc|cc}
+ h&a&\text{lower}&\text{upper}\\\hline
+ 0&1/22&5.625&5.629\\
+ 0&1/96&5.657&5.662\\
+ 2&1/22&6.339&6.344\\
+ 2&1/96&6.377&6.382
+\end{array}
+$$
+One local trace now distinguishes all four marks. Thus the advantage proved at the two equidistant sites does not extend even to this small change of the sampling protocol.
 
 # Scope and source
 
